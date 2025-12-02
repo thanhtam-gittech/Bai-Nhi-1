@@ -1,0 +1,251 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  width: 100%;
+  max-width: 1680px;
+  height: 252px;
+  background-image: url(./img/background-header.png);
+  background-size: cover;
+  background-position: center;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  padding: 12px 2px;
+  gap: 38px;
+  width: 833px;
+  height: 222px;
+  position: relative;
+  left: 25px;
+  top: 30px;
+}
+
+.logo img {
+  width: 146px;
+  height: 178px;
+}
+
+.logo .text h1 {
+  font-family: "Geist", sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 50px;
+  line-height: 65px;
+  letter-spacing: 0.1em;
+  color: #ffffff;
+  margin: 0;
+}
+
+.logo .text p {
+  font-family: "Geist", sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 35px;
+  line-height: 46px;
+  letter-spacing: 0.1em;
+  color: #ffffff;
+  margin: 0;
+}
+nav {
+  width: 100%;
+  max-width: 1680px;
+  height: 67px;
+  background-color: #b0afaf;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+}
+
+nav ul {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 16px 21px;
+  gap: 85px;
+  width: 839px;
+  height: 67px;
+  position: relative;
+  left: 28px;
+  list-style: none;
+}
+
+nav ul li {
+  list-style: none;
+}
+
+nav ul li a {
+  font-family: "Gentium Book Basic", serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 35px;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+nav ul li a.active {
+  color: #1e1e1e;
+}
+main {
+  width: 100%;
+  max-width: 1680px;
+  min-height: 800px;
+  background-color: #ffffff;
+  margin: 0 auto;
+}
+.container {
+  display: flex;
+}
+.content {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+.left {
+  box-sizing: border-box;
+  width: 1183px;
+  border-right: 1px solid #cacaca;
+  display: flex;
+  flex-direction: column;
+  gap: 29px;
+  padding: 30px 25px 30px 15px;
+}
+.img {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 11px 13px;
+  gap: 10px;
+  width: 534px;
+  height: 392px;
+  background: #ffffff;
+  border: 0.5px solid #cecaca;
+  box-shadow: 3px 3px 3px #cacaca;
+}
+.img p {
+  font-family: "Gentium Book Basic";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 35px;
+  line-height: 41px;
+  color: #000000;
+}
+.text-content {
+  width: 579px;
+  height: 242px;
+}
+
+.text-content h1 {
+  font-family: "Gentium Book Basic";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 45px;
+  line-height: 52px;
+  color: #000000;
+}
+
+.text-content h2 {
+  font-family: "Gentium Book Basic";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 35px;
+  line-height: 41px;
+  color: #e70000;
+  margin-bottom: 44px;
+}
+
+.text-content h2.header {
+  font-family: "Gentium Book Basic";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 35px;
+  line-height: 41px;
+  color: #e70000;
+  margin-bottom: 28px;
+}
+
+.text-content p {
+  font-family: "Gentium Book Basic";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 30px;
+  line-height: 35px;
+  color: #000000;
+}
+
+.text-content p.text {
+  font-family: "Gentium Book Basic";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 30px;
+  line-height: 35px;
+  color: #000000;
+  width: 550px;
+}
+.right {
+  width: 497px;
+  padding-top: 36px;
+}
+
+.right .text1 {
+  width: 497px;
+  margin-bottom: 140px;
+}
+.text1 h1,
+.text2 h1 {
+  font-family: "Gentium Book Basic";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 45px;
+  line-height: 52px;
+  color: #e70000;
+  margin-bottom: 22px;
+  padding-left: 23px;
+}
+.text1 p {
+  box-sizing: border-box;
+  border-bottom: 0.5px solid #cecaca;
+  box-shadow: 0 0.5px #cecaca;
+  font-family: "Gentium Book Basic";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 35px;
+  line-height: 41px;
+  color: #e70000;
+  margin-left: 38px;
+  padding-bottom: 10px;
+  margin-bottom: 6px;
+}
+.text2 p {
+  font-family: "Gentium Book Basic";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 30px;
+  line-height: 35px;
+  color: #000000;
+  margin-left: 50px;
+}
+footer {
+  width: 1680px;
+  height: 51px;
+  background: #cacaca;
+  margin: 0 auto;
+}
+footer p {
+  font-family: "Geist";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 26px;
+  color: #ffffff;
+  padding: 13px 0 12px 41px;
+}
